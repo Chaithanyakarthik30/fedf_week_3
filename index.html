@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <style>
+        .container {
+            background-color: rgb(60,60,51);
+            padding: 10px;
+            font-size:1.5rem;
+            /* dispaly:flex;
+            flex-wrap:wrap;*/
+        }
+
+        .box1 {
+            background-color:red;
+        }
+
+        .box2 {
+            background-color:green;
+        }
+        .box3 {
+            background-color:blue;
+        }
+        @media only screen and (max-width:700px){
+            .box1{
+                background-color:aliceblue;
+                font-size:2rem;
+            }
+        }
+        </style>
+        <body>
+        <section class="about">
+        <img src="images.jpeg">
+        <p>This page includes a responsive image and adjusts layout using CSS media queries.</p>
+        <div class="conttainer">
+            <div class="box1">BOX 1</div>
+            <div class="box2">BOX 2</div>
+            <div class="box3">BOX 3</div>
+
+        </div>
+    </body>
+</html>
